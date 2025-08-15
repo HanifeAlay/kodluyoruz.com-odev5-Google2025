@@ -1,0 +1,141 @@
+/* Genel */
+:root{
+  /* sayfa genelinde kullanılan ölçüler */
+  --search-width: 582px;
+  --search-height: 44px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  color:#202124;
+}
+
+/* Üst menü */
+.header{
+  list-style:none;
+  margin:10px 16px 0 0;
+  padding:0;
+  display:flex;
+  gap:16px;
+  justify-content:flex-end;
+  align-items:center;
+  font-size:13px;
+}
+
+.headerli a{
+  color:#1a0dab;
+  text-decoration:none;
+  display:block;
+  padding:5px 6px;
+}
+.headerli a:hover{ text-decoration:underline; }
+
+.headerli.icon img{ width:20px; height:20px; }
+.pic img{
+  width:32px; height:32px; border-radius:50%; object-fit:cover;
+}
+
+/* Logo */
+.container{ text-align:center; margin-top:90px; }
+.logo{ width:272px; height:auto; display:inline-block; }
+
+/* Arama alanı */
+.search-area{
+  position:relative;
+  width:var(--search-width);
+  height:var(--search-height);
+  margin:26px auto 0;
+  border:1px solid #dfe1e5;
+  border-radius:24px;
+  background:#fff;
+  display:block;
+}
+.search-area:hover{
+  box-shadow:0 2px 3px rgba(0,0,0,.24), 0 2px 5px rgba(0,0,0,.19);
+}
+
+/* Büyüteç ikonu (sol) */
+.search-icon{
+  position:absolute;
+  left:14px;
+  top:50%;
+  transform:translateY(-50%);
+  pointer-events:none;
+  display:flex; align-items:center; justify-content:center;
+}
+
+/* Mikrofon ikonu (sağ) */
+.mic{
+  position:absolute;
+  right:14px;
+  top:50%;
+  transform:translateY(-50%);
+  width:20px; height:20px;
+  pointer-events:none;
+}
+
+/* Input */
+.input{
+  position:absolute;
+  left:0; right:0;
+  top:0; bottom:0;
+  width:100%;
+  height:100%;
+  border:none;
+  outline:none;
+  background:transparent;
+  font:16px Arial, sans-serif;
+  color:rgba(0,0,0,.87);
+  /* ikonlara yer aç */
+  padding:0 44px;              /* sağ-sol boşluk */
+  line-height:var(--search-height);  /* yazıyı dikeyde ortala */
+}
+.input::placeholder{ color:#70757a; opacity:1; }
+
+/* Butonlar */
+.buttons{
+  margin-top:18px;
+  display:flex; justify-content:center; gap:8px;
+}
+.buttons button{
+  height:36px;
+  padding:0 16px;
+  border:1px solid #f2f2f2;
+  background:#f8f9fa;
+  color:#5f6368;
+  font:14px Arial, sans-serif;
+  border-radius:4px;
+  box-shadow:0 1px 2px rgba(0,0,0,.05);
+  cursor:pointer;
+}
+.buttons button:hover{
+  box-shadow:0 1px 2px rgba(0,0,0,.12);
+}
+
+/* Footer */
+footer{ margin-top:90px; }
+.footer{
+  position:fixed; left:0; right:0; bottom:0;
+  display:flex; align-items:center; gap:10px;
+  list-style:none; margin:0; padding:12px 16px;
+  background:#f2f2f2; border-top:1px solid #dadce0;
+}
+.footerli a{
+  color:#70757a; text-decoration:none; font-size:14px; padding:6px 8px;
+}
+.footerli a:hover{ text-decoration:underline; }
+.footerli.right{ margin-left:auto; }  /* sağ bloğu sağa it */
+
+
+
+
+
+
+
+
+
+
+
